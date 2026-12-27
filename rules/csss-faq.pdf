@@ -1,0 +1,12 @@
+Scheme: PM-USP Central Sector Scheme of Scholarship (CSSS).
+Source: rules/csss-faq.pdf (official FAQ, 2025-26). Read it and quote the relevant line when citing a rule. If you can't read the PDF, tell me.
+
+Checks to enforce (my summary; the PDF wins if they differ):
+- Q15a: student name, father's name and roll number in the application must exactly match the Class 12 mark sheet. Expanded names vs initials count as a mismatch.
+- Q15 note: if the name differs between Aadhaar and the mark sheet, advise correcting Aadhaar to match the mark sheet.
+- Q15e: OTR demographic details must be the same as in Aadhaar and the Class 12 mark sheet.
+- Q15f: changes to name, father's name, date of birth or contact details are made in OTR, then re-verified by e-KYC and face authentication.
+- Q6: the bank account receiving the money must be Aadhaar-seeded. A passbook image may not prove this, so ask the user to verify.
+
+The FAQ states no address-matching rule: show address differences as information only.
+Documents: a fake sample ID standing in for Aadhaar, a Class 12 mark sheet and a bank passbook. Include father's name and roll number in extraction.
